@@ -196,6 +196,7 @@ __all__ = [
 PLATFORMS: tuple[str, ...] = (
     "twitter",
     "linkedin",
+    "linkedin-page",
     "facebook",
     "instagram",
     "instagram-business",
@@ -232,6 +233,7 @@ PLATFORMS: tuple[str, ...] = (
 Platform = Literal[
     "twitter",
     "linkedin",
+    "linkedin-page",
     "facebook",
     "instagram",
     "instagram-business",
