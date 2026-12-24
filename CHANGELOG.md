@@ -6,6 +6,7 @@ All notable changes to `fopost` are documented here.
 
 ### Added
 
+- `linkedin-page` in `PLATFORMS` and the `Platform` type.
 - `client.designs`: `list`, `create`, `get`, `update` (returns a `DesignSaveResult` with the
   `design` and the saved `version`), `delete`, `versions` (`include_document=True` adds
   each version's document), `restore_version`, `duplicate`, `export` (`png`, `jpg`, `pdf`,

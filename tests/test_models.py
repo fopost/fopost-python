@@ -7,8 +7,8 @@ from fopost import PLATFORMS, Platform, Post, SocialAccount
 
 def test_the_platform_literal_and_tuple_agree() -> None:
     assert tuple(get_args(Platform)) == PLATFORMS
-    assert len(PLATFORMS) == 33
-    assert len(set(PLATFORMS)) == 33
+    assert len(PLATFORMS) == 34
+    assert len(set(PLATFORMS)) == 34
 
 
 def test_the_list_covers_the_platforms_the_api_returns() -> None:
